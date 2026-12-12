@@ -1,6 +1,12 @@
 # 📊 Excel Sales Performance Analysis Dashboard
 
-An end-to-end **Sales Data Analysis Project using Microsoft Excel** to analyze sales performance, identify business trends, and generate actionable insights through an interactive dashboard.
+<div align="center">
+
+![Excel Sales Performance Dashboard](assets/excel-dashboard-thumbnail.png)
+
+**An End-to-End Sales Data Analysis Project Using Microsoft Excel**
+
+</div>
 
 ## 📌 Project Overview
 
@@ -111,7 +117,7 @@ Based on the dataset:
 
 ## 📁 Project Files
 
-| File / Sheet | Description |
+| Sheet | Description |
 |---|---|
 | Raw_Data | Original sales dataset |
 | Clean_Data | Cleaned and prepared dataset |
@@ -150,7 +156,7 @@ Through this project, I gained practical experience in:
 Aspiring Data Analyst | Excel | SQL | Python | Power BI
 
 - GitHub: https://github.com/shubham-6969
-- Linkedin: https://www.linkedin.com/in/shubhampatwal017
+- LinkedIn: https://www.linkedin.com/in/shubhampatwal017
 
 ---
 
