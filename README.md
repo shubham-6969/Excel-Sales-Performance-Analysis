@@ -2,7 +2,7 @@
 
 <div align="center">
 
-![Excel Sales Performance Dashboard](assets/excel-dashboard-thumbnail.png)
+<img src="Sales%20Performance%20Dashboard%20Infographic.png" alt="Excel Sales Performance Dashboard" width="100%">
 
 **An End-to-End Sales Data Analysis Project Using Microsoft Excel**
 
